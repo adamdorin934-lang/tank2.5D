@@ -1,10 +1,6 @@
 <!doctype html>
 <html lang="sk"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<script>
-// SEM VLOŽ ODKAZ NA WEBOVÚ HRU medzi úvodzovky, napr. "https://example.com/hra/"
-const WEB_GAME_URL = "";
-</script>
 <title>Tank Arena — Tankové bitky pre Windows</title>
 <meta name="description" content="Zahraj si Tank Arena v prehliadači. Ukradni vlajku na mape Crossfire, sleduj duel botov alebo si stiahni plnú hru pre Windows.">
 <!-- Na GitHub Pages pridaj TankArena.zip vedľa index.html. Pri novej verzii nahraď ZIP pod rovnakým názvom. -->
@@ -57,10 +53,7 @@ dialog{background:#0d121a;border:1px solid #38414e;color:white;padding:0;width:m
 @media(max-width:980px){#demo .row{align-items:flex-start;flex-direction:column}#demo p{max-width:640px}.match .bar{padding:0 10px;gap:5px}.duo{gap:12px}.match .micro{font-size:10px}}
 @media(max-width:800px){.duo{grid-template-columns:100%;gap:24px}#demo{padding:34px 0}.match h3{font-size:23px}.keys{gap:12px}.match .bar{height:52px}.scoreline{height:44px}.match .stage .btn{font-size:18px}.match .micro{letter-spacing:0}}
 @media(max-width:380px){.match h3{font-size:19px}.match .bar button{width:25px}}
-footer .credit{font-size:14px;color:#b1bac8}footer .credit strong{color:var(--lime)}@media(max-width:600px){footer.wrap{flex-wrap:wrap;row-gap:16px}footer .credit{order:3;width:100%}}.hero .demo-link{background:#202d40;color:white}.hero .demo-link:hover{background:#394e66}.hero .actions .btn{padding-inline:19px;font-size:19px;gap:8px}#web-game[aria-disabled=true]{cursor:default}
-@media(min-width:781px) and (max-width:1130px){.hero .actions{max-width:410px}#web-game{flex-basis:100%}}
-@media(max-width:780px){#web-game{grid-column:1/-1}.hero .actions .btn{padding-inline:5px;font-size:clamp(14px,4.5vw,19px)}}
-</style></head>
+footer .credit{font-size:14px;color:#b1bac8}footer .credit strong{color:var(--lime)}@media(max-width:600px){footer.wrap{flex-wrap:wrap;row-gap:16px}footer .credit{order:3;width:100%}}</style></head>
 <body id="top">
 <svg style="position:absolute;width:0;height:0" aria-hidden="true"><symbol id="play" viewBox="0 0 24 24"><path d="M5 2L22 12 5 22Z"/></symbol><symbol id="down" viewBox="0 0 24 24"><path d="M12 2V16 M5 10L12 17 19 10 M3 16V22H21V16" stroke="currentColor" stroke-width="2.4" fill="none"/></symbol><symbol id="mark" viewBox="0 0 48 48"><path d="M3 5H45V27L24 45 3 27Z" fill="#c0fa39"/><path d="M8 10H40V25L24 38 8 25Z" fill="#111721"/><path d="M11 13H37V19H27V31L24 34 21 31V19H11Z" fill="#c0fa39"/></symbol></svg>
 <header class="wrap"><a class="logo" href="#top"><svg><use href="#mark"/></svg>Tank<em>Arena</em></a><nav><a href="#demo">Aréna 1v1</a><a href="#galeria">Galéria</a><a href="#hra">O hre</a></nav><button data-zip class="btn small"><svg><use href="#down"/></svg>Stiahnuť hru</button></header>
@@ -68,16 +61,7 @@ footer .credit{font-size:14px;color:#b1bac8}footer .credit strong{color:var(--li
 <div class="label">Taktické tankové bitky</div>
 <h1>TANK <em>ARENA</em></h1>
 <p>Vyber si výzbroj, prelom obranu a ukoristi vlajku. Vyzvi kamaráta alebo si zmeraj sily s botmi.</p>
-<div class="actions"><a class="btn" id="web-game"><svg><use href="#play"/></svg>Hrať web verziu</a><button class="btn demo-link" data-mode="play"><svg><use href="#play"/></svg>Hrať demo</button><button class="btn alt" data-zip><svg><use href="#down"/></svg>Stiahnuť hru</button></div>
-<script>
-const webGame = document.getElementById('web-game');
-const webAddress = WEB_GAME_URL.trim();
-if (webAddress) webGame.href = webAddress;
-else {
-  webGame.setAttribute('aria-disabled','true');
-  webGame.append(' · čoskoro');
-}
-</script>
+<div class="actions"><button class="btn" data-mode="play"><svg><use href="#play"/></svg>Hrať demo</button><button class="btn alt" data-zip><svg><use href="#down"/></svg>Stiahnuť hru</button></div>
 <div class="note"><svg viewBox="0 0 20 20"><path d="M0 0H9V9H0ZM11 0H20V9H11ZM0 11H9V20H0ZM11 11H20V20H11Z"/></svg> Windows 10 / 11 &nbsp;·&nbsp; 64-bit &nbsp;·&nbsp; ZIP</div>
 <button class="watch" data-mode="watch"><svg viewBox="0 0 30 30"><circle cx="15" cy="15" r="13" stroke="currentColor" fill="none" stroke-width="1.5"/><path d="M12 9L21 15 12 21Z"/></svg><div><span class="micro">Crossfire &nbsp;/&nbsp; 1v1</span>Sledovať duel botov</div></button>
 </div></div>
